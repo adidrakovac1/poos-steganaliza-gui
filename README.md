@@ -102,7 +102,7 @@ EfficientNet-B0 se ne koristi jer je na testnom skupu na nivou pogađanja.
 
 ## Izvještaj i notebookovi
 
-Cijeli projekat je opisan u izvještaju: [LV8_projektni_zadatak_tim_advokati.pdf](izvjestaj_projekta/LV8_projektni_zadatak_tim_advokati.pdf).
+Cijeli projekat je opisan u izvještaju: [Seminarski_rad_Detekcija_skrivenih_poruka_u_slikama.pdf](izvjestaj_projekta/Seminarski_rad_Detekcija_skrivenih_poruka_u_slikama.pdf).
 
 | Notebook | Sadržaj |
 |---|---|
