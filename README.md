@@ -100,6 +100,21 @@ je najbolji model za S-UNIWARD bio SVM (73,24 % i 61,91 %).
 
 EfficientNet-B0 se ne koristi jer je na testnom skupu na nivou pogađanja.
 
+## Izvještaj i notebookovi
+
+Cijeli projekat je opisan u izvještaju: [LV8_projektni_zadatak_tim_advokati.pdf](izvjestaj_projekta/LV8_projektni_zadatak_tim_advokati.pdf).
+
+| Notebook | Sadržaj |
+|---|---|
+| [LV5_preprocesiranje](notebookovi/LV5_preprocesiranje_tim_advokati.ipynb) | učitavanje i preprocesiranje skupa podataka |
+| [LV6_modeli](notebookovi/LV6_modeli_tim_advokati.ipynb) | opis modela |
+| [LV7_klasicni_pristup](notebookovi/LV7_klasicni_pristup_tim_advokati.ipynb) | SRM karakteristike, SVM i Random Forest |
+| [LV7_neuronske_mreze](notebookovi/LV7_neuronske_mreze_tim_advokati.ipynb) | eksperimenti sa neuronskim mrežama |
+| [LV7_konacne_konfiguracije](notebookovi/LV7_konacne_konfiguracije_tim_advokati.ipynb) | treniranje konačnih konfiguracija |
+| [LV8_evaluacija](notebookovi/LV8_evaluacija_tim_advokati.ipynb) | evaluacija i poređenje modela na testnom skupu |
+
+Notebookovi nisu potrebni za rad aplikacije. Za ponovno pokretanje traže skup podataka, koji nije u ovom repozitoriju.
+
 ## Fajlovi
 
 | Fajl | Sadržaj |
@@ -111,6 +126,8 @@ EfficientNet-B0 se ne koristi jer je na testnom skupu na nivou pogađanja.
 | `modeli/` | istrenirani modeli iz LV7 |
 | `podaci/` | rezultati iz LV8 i kalibracija |
 | `primjeri/` | 40 nasumičnih slika iz testnog skupa sa odgovorima |
+| `notebookovi/` | preprocesiranje, treniranje i evaluacija modela (LV5-LV8) |
+| `izvjestaj_projekta/` | izvještaj o projektu (PDF) |
 | `razvoj/` | skripte za kalibraciju, primjere i testove (nisu potrebne za rad aplikacije) |
 
 ## Ograničenja
