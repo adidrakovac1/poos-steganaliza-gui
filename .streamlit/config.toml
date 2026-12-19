@@ -1,0 +1,16 @@
+[server]
+address = "localhost"
+maxUploadSize = 1000
+[browser]
+gatherUsageStats = false
+[client]
+toolbarMode = "minimal"
+[theme]
+base = "light"
+primaryColor = "#4b3bc4"
+backgroundColor = "#f3f4fc"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1c1a3a"
+borderColor = "#d9daf0"
+baseRadius = "0.7rem"
+dataframeHeaderBackgroundColor = "#e9e8fb"

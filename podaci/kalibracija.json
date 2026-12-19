@@ -1,0 +1,120 @@
+{
+ "modeli": {
+  "Yedroudj-Net | WOW 0.4": {
+   "nagib": 0.951944652794821
+  },
+  "SRM + SVM | WOW 0.4": {
+   "nagib": 1.3597235949207822
+  },
+  "SRM + RF | WOW 0.4": {
+   "nagib": 2.2684154425226897
+  },
+  "Yedroudj-Net | S-UNIWARD 0.4": {
+   "nagib": 0.7814228557409508
+  },
+  "SRM + SVM | S-UNIWARD 0.4": {
+   "nagib": 1.4794843824308879
+  },
+  "SRM + RF | S-UNIWARD 0.4": {
+   "nagib": 2.1107632976147195
+  },
+  "Yedroudj-Net | WOW 0.2": {
+   "nagib": 0.9669511865338234
+  },
+  "SRM + SVM | WOW 0.2": {
+   "nagib": 0.9024059234803781
+  },
+  "SRM + RF | WOW 0.2": {
+   "nagib": 2.126614149980691
+  },
+  "Yedroudj-Net | S-UNIWARD 0.2": {
+   "nagib": 0.3889994740034769
+  },
+  "SRM + SVM | S-UNIWARD 0.2": {
+   "nagib": 0.9595246396681906
+  },
+  "SRM + RF | S-UNIWARD 0.2": {
+   "nagib": 2.0953920015924634
+  }
+ },
+ "auto": {
+  "naziv": "Yedroudj WOW 0.2 + SVM S-UNIWARD 0.2",
+  "tezine": {
+   "Yedroudj-Net | WOW 0.2": 0.8588947086196311,
+   "SRM + SVM | S-UNIWARD 0.2": 0.7404279048791109
+  },
+  "pomak": -0.18488033774059937,
+  "val_tacnost_cv": {
+   "WOW 0.4": 0.8019999999999999,
+   "S-UNIWARD 0.4": 0.783,
+   "WOW 0.2": 0.718,
+   "S-UNIWARD 0.2": 0.649
+  },
+  "test": {
+   "WOW 0.4": {
+    "tačnost": 0.7971485742871436,
+    "odziv": 0.8454227113556778,
+    "ROC-AUC": 0.9094642368708117
+   },
+   "S-UNIWARD 0.4": {
+    "tačnost": 0.7736368184092046,
+    "odziv": 0.7983991995997999,
+    "ROC-AUC": 0.8817212508205079
+   },
+   "WOW 0.2": {
+    "tačnost": 0.7106053026513257,
+    "odziv": 0.6723361680840421,
+    "ROC-AUC": 0.8089797775325882
+   },
+   "S-UNIWARD 0.2": {
+    "tačnost": 0.6485742871435718,
+    "odziv": 0.5482741370685342,
+    "ROC-AUC": 0.7328346514427799
+   }
+  },
+  "test_specifičnost": 0.7488744372186094,
+  "tekstura": {
+   "niska": {
+    "WOW 0.4": 0.9507692307692308,
+    "S-UNIWARD 0.4": 0.9376923076923077,
+    "WOW 0.2": 0.8876923076923078,
+    "S-UNIWARD 0.2": 0.7815384615384615
+   },
+   "srednja": {
+    "WOW 0.4": 0.8259587020648969,
+    "S-UNIWARD 0.4": 0.7949852507374632,
+    "WOW 0.2": 0.7116519174041298,
+    "S-UNIWARD 0.2": 0.6364306784660767
+   },
+   "visoka": {
+    "WOW 0.4": 0.6192250372578242,
+    "S-UNIWARD 0.4": 0.5931445603576752,
+    "WOW 0.2": 0.5380029806259314,
+    "S-UNIWARD 0.2": 0.5320417287630402
+   }
+  }
+ },
+ "tekstura_granice": [
+  1.653287649154663,
+  3.384028434753418
+ ],
+ "kandidati_val": {
+  "sve mreže + svi SVM": 0.738875,
+  "svih 12 modela": 0.73875,
+  "Yedroudj WOW 0.2 + SVM S-UNIWARD 0.2": 0.738,
+  "Yedroudj WOW 0.4 + 0.2 + SVM S-UNIWARD 0.4 + 0.2": 0.7374999999999999,
+  "Yedroudj-Net | WOW 0.2": 0.7213750000000001,
+  "Yedroudj WOW 0.4 + WOW 0.2": 0.720375,
+  "Yedroudj-Net | WOW 0.4": 0.7075,
+  "SRM + SVM | S-UNIWARD 0.2": 0.649125,
+  "SRM + SVM | WOW 0.2": 0.64375,
+  "SRM + SVM | S-UNIWARD 0.4": 0.633875,
+  "Yedroudj-Net | S-UNIWARD 0.4": 0.6325,
+  "SRM + SVM | WOW 0.4": 0.6311249999999999,
+  "Yedroudj-Net | S-UNIWARD 0.2": 0.606375,
+  "SRM + RF | S-UNIWARD 0.2": 0.5882499999999999,
+  "SRM + RF | WOW 0.2": 0.5866250000000001,
+  "SRM + RF | WOW 0.4": 0.5820000000000001,
+  "SRM + RF | S-UNIWARD 0.4": 0.5816250000000001
+ }
+}

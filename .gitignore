@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+okruzenje/
+# lokalne instalacije i pokretač, nisu dio repozitorija
+/za slanje/
+/instalacija/
+/Detekcija poruka.app/
