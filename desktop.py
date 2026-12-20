@@ -29,9 +29,20 @@ def slobodan_port():
 def pokreni_server(port):
     """Proces sa interfejsom. Gasi se čim se glavni proces završi (tada se zatvara stdin), i kada je nasilno ugašen."""
     def prati():
-        # os.read umjesto sys.stdin: nit koja drži bravu sys.stdin ruši Python pri gašenju
-        while os.read(0, 1024):
-            pass
+        if os.name == "nt":
+            # Na Windowsu se ne smije blokirajuće čitati stdin: dok nit čeka na pipe, učitavanje DLL-a sa C runtimeom
+            # (npr. numpy/OpenBLAS) zove GetFileType na stdin i zaglavi pod loader lockom, pa stane cijeli server.
+            # Zato se čeka da se ugasi glavni proces, preko njegovog handlea.
+            import ctypes
+            k32 = ctypes.windll.kernel32
+            h = k32.OpenProcess(0x00100000, False, int(os.environ.get("POOS_RODITELJ", "0")))  # SYNCHRONIZE
+            if not h:
+                return
+            k32.WaitForSingleObject(h, 0xFFFFFFFF)
+        else:
+            # os.read umjesto sys.stdin: nit koja drži bravu sys.stdin ruši Python pri gašenju
+            while os.read(0, 1024):
+                pass
         os._exit(0)
 
     threading.Thread(target=prati, daemon=True).start()
@@ -54,8 +65,8 @@ def main():
     log = open(LOG, "w", encoding="utf-8")
     kw = {"creationflags": subprocess.CREATE_NO_WINDOW} if os.name == "nt" else {}
     komanda = [sys.executable] if ZAPAKOVANO else [sys.executable, str(KORIJEN / "desktop.py")]
-    server = subprocess.Popen([*komanda, "--server", str(port)],
-                              cwd=KORIJEN, stdin=subprocess.PIPE, stdout=log, stderr=log, **kw)
+    server = subprocess.Popen([*komanda, "--server", str(port)], cwd=KORIJEN, stdin=subprocess.PIPE,
+                              stdout=log, stderr=log, env={**os.environ, "POOS_RODITELJ": str(os.getpid())}, **kw)
 
     def ugasi():
         if server.poll() is None:
